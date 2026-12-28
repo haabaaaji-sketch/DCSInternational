@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Replace yourdomain.com with your live Hostinger domain
+Sitemap: https://yourdomain.com/sitemap.xml
